@@ -110,6 +110,14 @@ Ejecuta el proyecto desde el menú **Run > Run Project**.
 Para cualquier otro problema, revisa la documentación o [Ir al apartado de Contacto](#contacto)
 
 
+## Bugs detectados pendientes de resolución
+En el apartado de Edición de Workout , en la sección de 'Uso de la aplicación" se han descrito dos bugs:
+1. Al entrar en la pantalla de edición del workout no aparecen los datos actuales del workout
+2. Al cerrar la pantalla de edición del workout , sin guardar, (haciendo click en el "aspa" para cerrar la pantalla), se elimina el workout
+
+Más detalle, accediendo al apartado mencionado  [Ir al apartado de "Editar(Modificar) un workout y ejercicios asociados"](#Editar(Modificar) un workout y ejercicios asociados)
+Los bugs se resolverán en la próxima versión que se publique de la aplicación.
+
 ## Quieres Contribuir?
 Entonces te recomendamos seguir los siguientes pasos: 
 ###      1. Haz un Fork del Repositorio
