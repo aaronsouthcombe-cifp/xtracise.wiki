@@ -6,7 +6,7 @@
 # Manual de Usuario
 
 ## Introducción
-Bienvenido al manual de usuario de **Mi Aplicación**. Esta aplicación está desarrollada en **Java 21** y está diseñada para [propósito de la app].
+Bienvenido al manual de usuario de **XTracise**. Esta aplicación está desarrollada en **Java 21** y está diseñada para que los entrenadores personales (usuarios de la aplicación) puedan gestionar los workouts (compuestos de ejercicios) de sus clientes.
 
 ## Requisitos del Sistema
 Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisitos:
