@@ -1,5 +1,6 @@
 
-![gym](https://github.com/user-attachments/assets/c012cb90-eb90-4974-bec7-cdc9cd15ee2b)
+![gym](https://github.com/user-attachments/assets/1fe69a87-79e6-4d15-a637-c34d9508c71c)
+
 
 
 # Introducción
