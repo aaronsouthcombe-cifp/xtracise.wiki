@@ -58,11 +58,22 @@ Al haber introducido una combinación de usuario y contraseña correctos, recibi
 4. Log out para salir de la aplicación  (o para entrar posteriormentecon otro usuario)
 ![image](https://github.com/user-attachments/assets/c85d6a47-c706-4f3a-8358-88ffb807f368)
 
+### Selección de usuario y de workout y vista de ejercicios.
+Al seleccionar un usuario  (lista Clients) , nos aparecen todos los workouts del cliente seleccionado (tabla Workouts que se encuentra a la derecha de los clientes).
+Si hacemos click para seleccionar  uno de los workouts, pasaremos a ver en la tabla Exercises, cuales son los ejercicios que componen ese workout.
+![image](https://github.com/user-attachments/assets/8c6192bb-4eca-4e21-9607-ca7bc2f66652)
+
+### Crear(Añadir) un workout y ejercicios asociados
+Entramos en este diálogo al pulsar en "Create"
+![image](https://github.com/user-attachments/assets/0f8a5f03-37dd-4507-a87e-fe46434a8369)
+
+Tenemos la posibilidad de definir una fecha para el workout  (fecha por defecto la fecha actual) y seleccionar los ejercicios que contendrán ese workout.  
+![image](https://github.com/user-attachments/assets/98b4f1a8-ef1c-4388-9439-feeb99ba598d)
+
+Nota: Si en la creación del workout no conocemos aun los ejercicios, no habría inconveniente  pues se introduce únicamente la fecha, no se introduce ningún ejercicio y tendremos posteriormente la opción de añadir ejercicios
 
 
-1. Ir a **Configuración**.
-2. Ajustar las preferencias según tu necesidad.
-3. Guardar los cambios.
+
 
 ## Solución de Problemas
 
