@@ -51,7 +51,7 @@ Al hacer click en el botón "login" de la pantalla inicial, se nos abre la panta
 
 
 ### Login correcto
-Al haber introducido una combinación de usuario y contraseña correctos, pasamos a la siguiente pantalla, que es cuando pasamos a tener ya a disposición las funcionalidades de la aplicación:
+Al haber introducido una combinación de usuario y contraseña correctos, recibimos un mensaje de bienvenida y , de inmediato, pasamos a la siguiente pantalla, que es cuando pasamos a tener ya a disposición las funcionalidades esenciales de la aplicación:
 1. selección de cliente/usuario
 2. vista de workouts (y los ejercicios de cada uno) del usuario seleccionado
 3. posibilidad de añadir, editar o eliminar un workout  (y los ejercicios de este)
