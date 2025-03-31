@@ -3,16 +3,64 @@
 
 
 
-# Introducción
-Breve descripción de qué hace la aplicación.  
-Propósito principal y a quién va dirigido.
+# Manual de Usuario
 
-# Instalación
-## Requisitos básicos
-### - [ ] Lenguaje de programación y versión.
-### - [ ] Otros requisitos necesarios.
+## Introducción
+Bienvenido al manual de usuario de **Mi Aplicación**. Esta aplicación está desarrollada en **Java 21** y está diseñada para [propósito de la app].
 
-## Instrucciones de instalación
-1. Clona este repositorio:  
-   ```bash
-   git clone <URL-del-repositorio>
+## Requisitos del Sistema
+Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisitos:
+
+- **Java 21** o superior instalado.
+- Sistema operativo: Windows, macOS o Linux.
+- Memoria RAM: Mínimo 4GB.
+- Espacio en disco: Al menos 500MB libres.
+
+## Instalación
+
+### 1. Descargar la Aplicación
+1. Visita el repositorio en GitHub: [Enlace al repositorio]
+2. Descarga el archivo **.jar** desde la sección de Releases.
+
+### 2. Ejecutar la Aplicación
+En la terminal o línea de comandos, ejecuta:
+```sh
+java -jar MiAplicacion.jar
+```
+
+## Uso de la Aplicación
+
+### Inicio
+Al abrir la aplicación, verás la pantalla principal con las siguientes opciones:
+
+- **Opción 1**: [Explicación]
+- **Opción 2**: [Explicación]
+- **Opción 3**: [Explicación]
+
+### Configuración
+Puedes configurar la aplicación desde el menú de ajustes:
+
+1. Ir a **Configuración**.
+2. Ajustar las preferencias según tu necesidad.
+3. Guardar los cambios.
+
+## Solución de Problemas
+
+### Error: "No se encuentra Java"
+Si ves este error, asegúrate de que Java 21 está instalado y agregado al **PATH**:
+```sh
+java -version
+```
+Debe mostrar **Java 21** en la salida.
+
+### Otros errores
+Para cualquier otro problema, revisa la documentación o crea un issue en GitHub.
+
+## Contribuir
+Si deseas contribuir al proyecto:
+1. Haz un fork del repositorio.
+2. Crea una rama con tus cambios.
+3. Envía un pull request.
+
+## Contacto
+Para más información, visita [Enlace al repositorio] o contacta al equipo de desarrollo en [correo@example.com].
