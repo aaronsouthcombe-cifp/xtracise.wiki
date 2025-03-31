@@ -87,6 +87,10 @@ Al pulsar en "Delete" recibirá un mensaje de confirmación. En caso de pulsar "
 Se borra en el mismo proceso tanto el workout como sus ejercicios asociados.
 ![image](https://github.com/user-attachments/assets/147a9c48-972c-474d-8909-64cfc3209543)
 
+### Logout
+El "Logout" sería para salir de la aplicación definitivamente o para acceder posteriormente con otro usuario.
+![image](https://github.com/user-attachments/assets/13fbbfca-ae47-4ee1-85b2-29b271818f01)
+
 
 ## Solución de Problemas
 
