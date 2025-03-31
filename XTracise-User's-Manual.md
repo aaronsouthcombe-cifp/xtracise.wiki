@@ -39,14 +39,24 @@ Nota: la aplicación necesita de las siguientes dependencias, pero en condicione
 ## Uso de la Aplicación
 
 ### Inicio
-Al abrir la aplicación, verás la pantalla principal con las siguientes opciones:
+Al abrir la aplicación, verás la pantalla principal con el botón de Login:
+![image](https://github.com/user-attachments/assets/c1339972-5efe-4492-b673-e08d5fc0bb54)
 
-- **Opción 1**: [Explicación]
-- **Opción 2**: [Explicación]
-- **Opción 3**: [Explicación]
+### Login con datos del usuario
+Al hacer click en el botón "login" de la pantalla inicial, se nos abre la pantalla modal que vemos en pantalla , introducimos usuario y contraseña y pulsamos en Login.
+![image](https://github.com/user-attachments/assets/698c07c8-5f0b-42cf-ba68-d2e71d50928c)
 
-### Configuración
-Puedes configurar la aplicación desde el menú de ajustes:
+### Login incorrecto
+
+
+### Login correcto
+Al haber introducido un usuario y contraseña correcto, pasamos a la siguiente pantalla, que es cuando pasamos a tener ya a disposición las funcionalidades de la aplicación:
+1. selección de cliente/usuario
+2. vista de workouts (y los ejercicios de cada uno) del usuario seleccionado
+3. posibilidad de añadir, editar o eliminar un workout  (y los ejercicios de este)
+![image](https://github.com/user-attachments/assets/c85d6a47-c706-4f3a-8358-88ffb807f368)
+
+
 
 1. Ir a **Configuración**.
 2. Ajustar las preferencias según tu necesidad.
