@@ -1,6 +1,4 @@
-
 ![gym](https://github.com/user-attachments/assets/1fe69a87-79e6-4d15-a637-c34d9508c71c)
-
 
 
 # Manual de Usuario
@@ -82,7 +80,6 @@ Seguir los siguientes pasos:
 Si tienes preguntas, encuentras problemas o deseas colaborar con el desarrollo de esta aplicación, no dudes en ponerte en contacto con nosotros:
 
 - **Repositorio de GitHub**: Visita nuestro repositorio para más información, reportar problemas o explorar la documentación: [[Repositorio de XTracise]](https://github.com/aaronsouthcombe-cifp/xtracise.git)
-- **Correo electrónico**: Escríbenos a [correo@example.com] para consultas directas o soporte técnico.
-- **Issues en GitHub**: Si has encontrado un error o tienes alguna sugerencia, abre un [Issue aquí](https://github.com/usuario/repo/issues).
+- **Issues en GitHub**: Si has encontrado un error o tienes alguna sugerencia, abre un [Issue aquí](https://github.com/aaronsouthcombe-cifp/xtracise/issues).
 
 También estamos disponibles para cualquier feedback o comentarios que tengas sobre el proyecto. ¡Tu participación es muy importante para nosotros!
