@@ -47,13 +47,15 @@ Al hacer click en el botón "login" de la pantalla inicial, se nos abre la panta
 ![image](https://github.com/user-attachments/assets/698c07c8-5f0b-42cf-ba68-d2e71d50928c)
 
 ### Login incorrecto
+![image](https://github.com/user-attachments/assets/9875e9c5-8a85-46f9-83c8-c994b93c87de)
 
 
 ### Login correcto
-Al haber introducido un usuario y contraseña correcto, pasamos a la siguiente pantalla, que es cuando pasamos a tener ya a disposición las funcionalidades de la aplicación:
+Al haber introducido una combinación de usuario y contraseña correctos, pasamos a la siguiente pantalla, que es cuando pasamos a tener ya a disposición las funcionalidades de la aplicación:
 1. selección de cliente/usuario
 2. vista de workouts (y los ejercicios de cada uno) del usuario seleccionado
 3. posibilidad de añadir, editar o eliminar un workout  (y los ejercicios de este)
+4. Log out para salir de la aplicación  (o para entrar posteriormentecon otro usuario)
 ![image](https://github.com/user-attachments/assets/c85d6a47-c706-4f3a-8358-88ffb807f368)
 
 
