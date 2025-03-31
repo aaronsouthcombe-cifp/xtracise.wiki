@@ -4,8 +4,8 @@ Propósito principal y a quién va dirigido.
 
 # Instalación
 ## Requisitos básicos
-###- [ ] Lenguaje de programación y versión.
-###- [ ] Otros requisitos necesarios.
+- [ ] Lenguaje de programación y versión.
+- [ ] Otros requisitos necesarios.
 
 ## Instrucciones de instalación
 1. Clona este repositorio:  
