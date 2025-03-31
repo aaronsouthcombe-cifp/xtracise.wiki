@@ -22,13 +22,13 @@ Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisi
 
 ### 1. Descargar la Aplicación
 1. Visita el repositorio en GitHub: [[Repositorio de XTracise]](https://github.com/aaronsouthcombe-cifp/xtracise.git)
-2. Descarga el archivo **.jar** desde la sección de Releases.
+2. Abre tu terminal o línea de comandos.
+3. Ejecuta el siguiente comando para clonar el repositorio:  
+   ```bash
+   git clone [<URL-del-repositorio>](https://github.com/aaronsouthcombe-cifp/xtracise.git)
 
-### 2. Ejecutar la Aplicación
-En la terminal o línea de comandos, ejecuta:
-```sh
-java -jar MiAplicacion.jar
-```
+
+
 
 ## Uso de la Aplicación
 
