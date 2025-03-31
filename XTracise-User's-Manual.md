@@ -65,12 +65,12 @@ Para cualquier otro problema, revisa la documentación o [Ir al apartado de Cont
 
 ## Quieres Contribuir?
 Entonces te recomendamos seguir los siguientes pasos: 
-### 1. Haz un Fork del Repositorio
+###      1. Haz un Fork del Repositorio
 1. Ve al repositorio en GitHub.
 2. Haz clic en el botón **Fork** (ubicado en la parte superior derecha de la página).
 3. Esto creará una copia del repositorio en tu cuenta de GitHub.
 
-### 2. Clona tu Fork Localmente
+###      2. Clona tu Fork Localmente
 1. Abre tu terminal o línea de comandos.
 2. Clona tu fork en tu máquina local con el siguiente comando:  
    ```bash
