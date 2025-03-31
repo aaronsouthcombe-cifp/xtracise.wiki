@@ -91,6 +91,9 @@ Se borra en el mismo proceso tanto el workout como sus ejercicios asociados.
 El "Logout" sería para salir de la aplicación definitivamente o para acceder posteriormente con otro usuario.
 ![image](https://github.com/user-attachments/assets/13fbbfca-ae47-4ee1-85b2-29b271818f01)
 
+![image](https://github.com/user-attachments/assets/e1a90af0-a268-4a4e-8bac-cc7f4147b49b)
+
+
 
 ## Solución de Problemas
 
