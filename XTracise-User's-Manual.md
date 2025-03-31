@@ -82,6 +82,10 @@ La pantalla de edición del workout es prácticamente idéntica a la de Crear. T
 Tener en cuenta también el siguiente bug detectado en la página de edición: si cerramos la página de edición , no recibimos ningún aviso pero se elimina de la base de datos el workout en edición.
 ![image](https://github.com/user-attachments/assets/23a607c5-a8a8-4fb0-a58f-3ba2c7645b99)
 
+### Eliminar un workout y sus ejercicios asociados
+Al pulsar en "Delete" recibirá un mensaje de confirmación. En caso de pulsar "No" queda sin efecto el proceso de eliminación.
+Se borra en el mismo proceso tanto el workout como sus ejercicios asociados.
+![image](https://github.com/user-attachments/assets/147a9c48-972c-474d-8909-64cfc3209543)
 
 
 ## Solución de Problemas
