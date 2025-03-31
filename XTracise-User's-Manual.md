@@ -113,7 +113,7 @@ Para cualquier otro problema, revisa la documentación o [Ir al apartado de Cont
 ## Bugs detectados pendientes de resolución
 En el apartado de Edición de Workout , en la sección de 'Uso de la aplicación" se han descrito dos bugs:
 1. Al entrar en la pantalla de edición del workout no aparecen los datos actuales del workout
-2. Al cerrar la pantalla de edición del workout , sin guardar, (haciendo click en el "aspa" para cerrar la pantalla), se elimina el workout
+2. Al cerrar la pantalla de edición del workout , sin guardar, (haciendo click en el "aspa" para cerrar la pantalla), se elimina el workout sin dar ningún tipo de aviso.
 
 Más detalle, accediendo al apartado mencionado  [Ir al apartado de "Editar(Modificar) un workout y ejercicios asociados"](#Editar(Modificar) un workout y ejercicios asociados)
 Los bugs se resolverán en la próxima versión que se publique de la aplicación.
