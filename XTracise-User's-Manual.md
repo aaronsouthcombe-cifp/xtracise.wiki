@@ -19,7 +19,7 @@ Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisi
 ## Instalación
 
 ### 1. Descargar la Aplicación
-1. Visita el repositorio en GitHub: [[Enlace al repositorio]](https://github.com/aaronsouthcombe-cifp/xtracise.git)
+1. Visita el repositorio en GitHub: [[Repositorio de XTracise]](https://github.com/aaronsouthcombe-cifp/xtracise.git)
 2. Descarga el archivo **.jar** desde la sección de Releases.
 
 ### 2. Ejecutar la Aplicación
