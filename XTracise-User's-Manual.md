@@ -52,18 +52,21 @@ Puedes configurar la aplicación desde el menú de ajustes:
 
 ## Solución de Problemas
 
-### Error: "No se encuentra Java"
-Si ves este error, asegúrate de que Java 21 está instalado y agregado al **PATH**:
-```sh
-java -version
-```
-Debe mostrar **Java 21** en la salida.
+### Error: "Problemas al ejecutar la aplicación"
+Si la aplicación no se ejecuta después de importar el proyecto, verifica lo siguiente:
+
+Revisa la configuración de Run Configuration en tu IDE.
+
+Asegúrate de que el archivo principal (**main**) esté correctamente configurado.
+
+Ejecuta el proyecto desde el menú **Run > Run Project**.
 
 ### Otros errores
-Para cualquier otro problema, revisa la documentación o crea un issue en GitHub.
+Para cualquier otro problema, revisa la documentación o [Ir al apartado de Contacto](#contacto)
 
-## Quiero Contribuir
-Seguir los siguientes pasos: 
+
+## Quieres Contribuir?
+Entonces te recomendamos seguir los siguientes pasos: 
 ### 1. Haz un Fork del Repositorio
 1. Ve al repositorio en GitHub.
 2. Haz clic en el botón **Fork** (ubicado en la parte superior derecha de la página).
