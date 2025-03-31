@@ -67,11 +67,21 @@ Si hacemos click para seleccionar  uno de los workouts, pasaremos a ver en la ta
 Entramos en este diálogo al pulsar en "Create"
 ![image](https://github.com/user-attachments/assets/0f8a5f03-37dd-4507-a87e-fe46434a8369)
 
-Tenemos la posibilidad de definir una fecha para el workout  (fecha por defecto la fecha actual) y seleccionar los ejercicios que contendrán ese workout.  
+Tenemos la posibilidad de definir una fecha para el workout  (fecha por defecto la fecha actual) y seleccionar los ejercicios que contendrán ese workout.
+Para seleccionar más de un ejercicio, hay que mantener presionada la tecla <Ctrl> antes de cada click sobre un workout a seleccionar  
 ![image](https://github.com/user-attachments/assets/98b4f1a8-ef1c-4388-9439-feeb99ba598d)
 
-Nota: Si en la creación del workout no conocemos aun los ejercicios, no habría inconveniente  pues se introduce únicamente la fecha, no se introduce ningún ejercicio y tendremos posteriormente la opción de añadir ejercicios
+Nota: Si en la creación del workout no conocemos aun todos los ejercicios, no habría inconveniente  pues se introduce únicamente la fecha y un único ejercicio, tendremos posteriormente la opción de añadir más ejercicios. Un ejercicio sí que hay que introducirlo como mínimo al introducir el workout,la aplicación así lo requiere.  Si no introducimos ese mínimo, recibimos este aviso:
+![image](https://github.com/user-attachments/assets/f5f0e189-a55d-4e62-be56-f619cfc66b90)
 
+
+### Editar(Modificar) un workout y ejercicios asociados
+La pantalla de edición del workout es prácticamente idéntica a la de Crear. Tenga en cuenta lo que se explica sobre la pantalla. Hay un bug que hace que al editar no vemos los datos que contenía el workout hasta el momento.
+![image](https://github.com/user-attachments/assets/1c45fc67-054c-4802-bc6e-132d02b963c4)
+
+Tener en cuenta también el bug detectado en la página de edición. Si cerramos la página de edición , no recibimos ningún aviso pero se elimina de la base 
+de datos el workout en edición.
+![image](https://github.com/user-attachments/assets/23a607c5-a8a8-4fb0-a58f-3ba2c7645b99)
 
 
 
