@@ -64,11 +64,25 @@ Debe mostrar **Java 21** en la salida.
 ### Otros errores
 Para cualquier otro problema, revisa la documentación o crea un issue en GitHub.
 
-## Contribuir
-Si deseas contribuir al proyecto:
-1. Haz un fork del repositorio.
-2. Crea una rama con tus cambios.
-3. Envía un pull request.
+## Quiero Contribuir
+Seguir los siguientes pasos: 
+### 1. Haz un Fork del Repositorio
+1. Ve al repositorio en GitHub.
+2. Haz clic en el botón **Fork** (ubicado en la parte superior derecha de la página).
+3. Esto creará una copia del repositorio en tu cuenta de GitHub.
+
+### 2. Clona tu Fork Localmente
+1. Abre tu terminal o línea de comandos.
+2. Clona tu fork en tu máquina local con el siguiente comando:  
+   ```bash
+   git clone https://github.com/tu-usuario/tu-repositorio.git
 
 ## Contacto
-Para más información, visita [Enlace al repositorio] o contacta al equipo de desarrollo en [correo@example.com].
+
+Si tienes preguntas, encuentras problemas o deseas colaborar con el desarrollo de esta aplicación, no dudes en ponerte en contacto con nosotros:
+
+- **Repositorio de GitHub**: Visita nuestro repositorio para más información, reportar problemas o explorar la documentación: [[Repositorio de XTracise]](https://github.com/aaronsouthcombe-cifp/xtracise.git)
+- **Correo electrónico**: Escríbenos a [correo@example.com] para consultas directas o soporte técnico.
+- **Issues en GitHub**: Si has encontrado un error o tienes alguna sugerencia, abre un [Issue aquí](https://github.com/usuario/repo/issues).
+
+También estamos disponibles para cualquier feedback o comentarios que tengas sobre el proyecto. ¡Tu participación es muy importante para nosotros!
