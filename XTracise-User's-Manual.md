@@ -18,13 +18,11 @@ Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisi
 
 ## Instalación
 
-Descargar la Aplicación
-1. Visita el repositorio en GitHub: [[Repositorio de XTracise]](https://github.com/aaronsouthcombe-cifp/xtracise.git)
-2. Abre tu terminal o línea de comandos.
-3. Ejecuta el siguiente comando para clonar el repositorio:  
+1. Abre tu terminal o línea de comandos.
+2. Ejecuta el siguiente comando para clonar el repositorio:  
    ```bash
    git clone https://github.com/aaronsouthcombe-cifp/xtracise.git
-4. Abrir y ejecutar el proyecto clonado desde un IDE.
+3. Abrir y ejecutar el proyecto clonado desde un IDE.
 
 Nota: la aplicación necesita de las siguientes dependencias, pero en condiciones normales no será necesario hacer nada al respecto al tratarse de un proyecto Maven y tener las dependencias correctamente configuradas en el fichero de configuración (pom.xml)
 * miglayout-swing version 11.4.2
