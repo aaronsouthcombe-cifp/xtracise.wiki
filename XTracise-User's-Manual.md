@@ -79,8 +79,7 @@ Nota: Si en la creación del workout no conocemos aun todos los ejercicios, no h
 La pantalla de edición del workout es prácticamente idéntica a la de Crear. Tenga en cuenta lo que se explica sobre la pantalla. Hay un bug que hace que al editar no vemos los datos que contenía el workout hasta el momento.
 ![image](https://github.com/user-attachments/assets/1c45fc67-054c-4802-bc6e-132d02b963c4)
 
-Tener en cuenta también el bug detectado en la página de edición. Si cerramos la página de edición , no recibimos ningún aviso pero se elimina de la base 
-de datos el workout en edición.
+Tener en cuenta también el siguiente bug detectado en la página de edición: si cerramos la página de edición , no recibimos ningún aviso pero se elimina de la base de datos el workout en edición.
 ![image](https://github.com/user-attachments/assets/23a607c5-a8a8-4fb0-a58f-3ba2c7645b99)
 
 
