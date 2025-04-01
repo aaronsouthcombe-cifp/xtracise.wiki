@@ -7,7 +7,7 @@
 Bienvenido al manual de usuario de **XTracise**. Esta aplicación está desarrollada en **Java 21** y está diseñada para que los entrenadores personales (usuarios de la aplicación) puedan gestionar los workouts (compuestos de ejercicios) de sus clientes.
 
 ## Requisitos del Sistema
-Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisitos (los requisitos de memoria RAM y espacio en Disco son recomendaciones, la aplicación podría configurarse incluso con menos capacidad que la indicada, pero no se recomienda para una ejecución óptima de la aplicación:
+Para ejecutar esta aplicación, asegúrate de cumplir con los siguientes requisitos (los requisitos de memoria RAM y espacio en Disco son recomendaciones, la aplicación podría configurarse incluso con menos capacidad que la indicada, pero no se recomienda para una ejecución óptima de la aplicación):
 
 - **Java 21** o superior instalado.
 - Sistema operativo: Windows, macOS o Linux.
