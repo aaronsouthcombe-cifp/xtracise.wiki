@@ -82,6 +82,12 @@ La pantalla de edición del workout es prácticamente idéntica a la de Crear. T
 Tener en cuenta también el siguiente bug detectado en la página de edición: si cerramos la página de edición , no recibimos ningún aviso pero se elimina de la base de datos el workout en edición.
 ![image](https://github.com/user-attachments/assets/23a607c5-a8a8-4fb0-a58f-3ba2c7645b99)
 
+Se puede ver el proceso completo del error causado por el bug comentado en el siguiente video:
+[video accidental delete of workout when editing](https://github.com/user-attachments/assets/2039b9f2-ba7c-48d5-bd16-cc52dfc5042b)
+
+Y aquí el issue publicado sobre el citado bug a la espera de resolución:
+[Issue bug accidental delete](https://github.com/aaronsouthcombe-cifp/xtracise/issues/3)
+
 ### Eliminar un workout y sus ejercicios asociados
 Al pulsar en "Delete" recibirá un mensaje de confirmación. En caso de pulsar "No" queda sin efecto el proceso de eliminación.
 Se borra en el mismo proceso tanto el workout como sus ejercicios asociados.
