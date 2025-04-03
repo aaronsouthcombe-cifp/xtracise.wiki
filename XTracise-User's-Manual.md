@@ -33,7 +33,7 @@ Nota: la aplicación necesita de las siguientes dependencias, pero en condicione
 * mssql-jdbc version 12.4.2.jre11
 
 ## Ejecución
-Abrir y ejecutar el proyecto clonado desde un IDE.
+Abrir y ejecutar el proyecto clonado desde un IDE de Java.
 
 ## Uso de la Aplicación
 
