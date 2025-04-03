@@ -77,7 +77,7 @@ Nota: Si en la creación del workout no conocemos aun todos los ejercicios, no h
 ### Editar(Modificar) un workout y ejercicios asociados
 La pantalla de edición del workout es prácticamente idéntica a la de Crear. Tenga en cuenta lo que se explica sobre la pantalla. Hay un bug que hace que al editar no vemos los datos que contenía el workout hasta el momento.
 ![image](https://github.com/user-attachments/assets/1c45fc67-054c-4802-bc6e-132d02b963c4)
-[Video sobre el mencionado bug](https://github.com/user-attachments/assets/c0c773d7-ef07-471c-9062-2d1053f8bf76)
+[Video sobre el mencionado bug](https://github.com/user-attachments/assets/c0c773d7-ef07-471c-9062-2d1053f8bf76) <br>
 [Issue solicitado al desarrolador sobre dicho  bug, a la espera de resolución](https://github.com/aaronsouthcombe-cifp/xtracise/issues/5)
 
 
