@@ -77,6 +77,9 @@ Nota: Si en la creación del workout no conocemos aun todos los ejercicios, no h
 ### Editar(Modificar) un workout y ejercicios asociados
 La pantalla de edición del workout es prácticamente idéntica a la de Crear. Tenga en cuenta lo que se explica sobre la pantalla. Hay un bug que hace que al editar no vemos los datos que contenía el workout hasta el momento.
 ![image](https://github.com/user-attachments/assets/1c45fc67-054c-4802-bc6e-132d02b963c4)
+[Video sobre el mencionado bug](https://github.com/user-attachments/assets/c0c773d7-ef07-471c-9062-2d1053f8bf76)
+[Issue solicitado al desarrolador sobre dicho  bug, a la espera de resolución](https://github.com/aaronsouthcombe-cifp/xtracise/issues/5)
+
 
 Tener en cuenta también el siguiente bug detectado en la página de edición: si cerramos la página de edición , no recibimos ningún aviso pero se elimina de la base de datos el workout en edición.
 ![image](https://github.com/user-attachments/assets/23a607c5-a8a8-4fb0-a58f-3ba2c7645b99)
@@ -89,7 +92,7 @@ Y aquí el issue publicado sobre el citado bug a la espera de resolución:
 
 ### Eliminar un workout y sus ejercicios asociados
 Al pulsar en "Delete" recibirá un mensaje de confirmación. En caso de pulsar "No" queda sin efecto el proceso de eliminación.
-Se borra en el mismo proceso tanto el workout como sus ejercicios asociados.
+En caso de confirmar ("Si") Se borra en el mismo proceso tanto el workout como sus ejercicios asociados.
 ![image](https://github.com/user-attachments/assets/147a9c48-972c-474d-8909-64cfc3209543)
 
 ### Logout
